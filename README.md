@@ -1,4 +1,4 @@
-# Scientific Storytelling ｜ 科研论文逻辑重构与科学叙事
+# 科研论文写作与论证｜从摘要到结论
 
 从实验记录、仿真结果和图表中找出能被证据支持的主张。适用于中英文引言与摘要、独立 Results、合写 Results and Discussion 和学位论文章节。
 
@@ -15,17 +15,18 @@
 - **Codex**　将 [scientific-storytelling](scientific-storytelling/SKILL.md) 所在的完整文件夹复制到用户技能目录（如 `~/.codex/skills/`），保留 agents 和 references。新会话调用 `$scientific-storytelling`。
 - **ChatGPT 技能**　在[技能页](https://chatgpt.com/skills)选择添加并上传技能。只压缩 scientific-storytelling 文件夹，保留这个顶层文件夹和其中的 SKILL.md。上传打好的技能 ZIP。仓库源码 ZIP 含有其他文件，不能代替技能 ZIP。
 - **工作空间**　管理员可在 OpenAI 控制台的工作空间技能页管理已有技能或上传同一技能 ZIP。若个人上传的版本已出现在管理页，先核对所有者和可见范围，避免重复创建。
-- **自定义 GPT**　把 [指令](chatgpt/GPT-Instructions.txt) 的全文填入 GPT 配置的“指令”栏，将 [参考资料](chatgpt/scientific-storytelling-knowledge.md) 上传至“知识”。可用名称“科研论文逻辑重构与科学叙事”。上传知识文件本身不会设置指令。
+- **自定义 GPT**　把 [指令](chatgpt/GPT-Instructions.txt) 的全文填入 GPT 配置的“指令”栏，将 [参考资料](chatgpt/scientific-storytelling-knowledge.md) 上传至“知识”。可用名称“科研论文写作与论证｜从摘要到结论”。上传知识文件本身不会设置指令。
 
-## v1.1.0 · 引言和摘要
+## v1.2.0 · 从摘要到结论
 
-[下载可直接导入的技能 ZIP](https://github.com/libwszu/scientific-storytelling/releases/download/v1.1.0/scientific-storytelling.zip)
+[下载可直接导入的技能 ZIP](https://github.com/libwszu/scientific-storytelling/releases/download/v1.2.0/scientific-storytelling.zip)
 
 - 引言按背景、文献进展、具体缺口、目的与价值组织。可以只查段尾衔接，也可以逐句指导。六类缺口都需要文献支持。
 - 摘要从核心发现反推背景与问题，可按六个功能写成单段，也可使用期刊指定栏目。支持中英文限字、双语复核和方案摘要。
+- 结果交代直接观察，讨论比较解释和局限，结论回答原问题。支持合写和分写。检查同一发现从讨论进入结论时是否被夸大。
 - 联检时逐个对照引言承诺、实际方法、结果位置、摘要结论和适用边界。只给摘要时检查内部一致性。
 
-## 七种用法
+## 八种用法
 
 | 材料 | 建议请求 |
 |---|---|
@@ -35,6 +36,7 @@
 | 已有初稿 | 逐段概括核心发现，按优先级找出论证断点，给我修改前后的同口径评分。 |
 | 图表 | 按子问题组织所有图，给出新旧图号、证据角色与缺少的对照。 |
 | 结果与讨论 | 把观察与解释分开。写英文 Results，用中文列出 Discussion 需要核实的机制。 |
+| 结论 | 逐条对照引言和讨论，删去没有证据的机制断言，明确适用范围。 |
 | 目标期刊样文 | 比较这些文章的论证顺序和讨论位置，标出依据，再改我的大纲。 |
 
 ## 进一步阅读

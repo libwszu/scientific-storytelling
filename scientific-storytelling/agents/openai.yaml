@@ -1,4 +1,4 @@
 interface:
-  display_name: "科研论文逻辑重构与科学叙事"
-  short_description: "把实验流水账重构为有科学问题、有证据、有边界的论文论证"
-  default_prompt: "使用 $scientific-storytelling 审查这段论文，梳理论点和证据，保留反例并给出可直接使用的改稿。"
+  display_name: "科研论文写作与论证｜从摘要到结论"
+  short_description: "组织论文主线，撰写摘要、引言、结果、讨论与结论，核对论点与证据"
+  default_prompt: "使用 $scientific-storytelling 核对引言、结果、讨论、结论和摘要，保留反例并修改证据不足的表述。"
